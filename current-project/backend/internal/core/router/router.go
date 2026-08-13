@@ -17,8 +17,6 @@ import (
 	"github.com/Avito-Team-Not-Found/tricky-exchanger/internal/middleware"
 )
 
-// New создаёт gin.Engine и регистрирует маршруты приложения.
-// tokenParser проверяет JWT для защищённых маршрутов (см. middleware.Auth).
 func New(
 	tokenParser middleware.TokenParser,
 	pingH *PingHandler,
@@ -84,14 +82,19 @@ func New(
 			chains.PUT("/:id/votes", chainH.Vote)
 			chains.DELETE("/:id/votes", chainH.WithdrawVote)
 			chains.POST("/:id/confirm", chainH.Confirm)
+			chains.POST("/:id/unconfirm", chainH.Unconfirm)
 			chains.POST("/:id/think", chainH.Think)
 			chains.POST("/:id/decline", chainH.Decline)
 			chains.GET("/:id/replacements", chainH.ListReplacements)
 			chains.PUT("/:id/replacement", chainH.SelectReplacement)
-
+			chains.POST("/:id/receipt", chainH.ConfirmReceipt)
 		}
 
-		// восстановление пароля по коду с почты — не защищено, пользователь ещё не залогинен
+		// Handoff callback (MVP без внешней auth; перед продом — защита).
+		integrations := api.Group("/integrations")
+		integrations.POST("/avito/handoffs", chainH.Handoff)
+
+		// recovery без JWT: пользователь ещё не залогинен
 		recovery := api.Group("/account/password-recovery")
 		recovery.POST("/send-code/", userH.SendRecoveryCode)
 		recovery.POST("/verify-code/", userH.VerifyRecoveryCode)

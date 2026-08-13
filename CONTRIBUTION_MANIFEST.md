@@ -2,56 +2,95 @@
 
 Снимок построен по немержевым коммитам автора `DaniilBragin <danbgavindv90835@gmail.com>` в исходном репозитории.
 
-- Всего затронутых путей: 104
-- Актуальные файлы: 39
-- Исторические файлы с версией автора: 59
-- Удаления без версии автора: 6
+- Всего затронутых путей: 146
+- Актуальные файлы: 76
+- Исторические файлы с версией автора: 63
+- Удаления без версии автора: 7
+- Пропущены (секреты/артефакты): 0
 
 ## Актуальные файлы
 
-- `current-project/.env.example` — последний коммит автора: `2def0c0`
-- `current-project/.gitignore` — последний коммит автора: `8bfbe10`
+- `current-project/.env.deploy.example` — последний коммит автора: `be078f1`
+- `current-project/.env.example` — последний коммит автора: `be078f1`
+- `current-project/.gitignore` — последний коммит автора: `3b6b387`
 - `current-project/Makefile` — последний коммит автора: `e72eb50`
-- `current-project/backend/Dockerfile` — последний коммит автора: `ff3df0d`
+- `current-project/backend/Dockerfile` — последний коммит автора: `be078f1`
 - `current-project/backend/README.md` — последний коммит автора: `5ed02da`
-- `current-project/backend/cmd/api/main.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/go.mod` — последний коммит автора: `e72eb50`
-- `current-project/backend/go.sum` — последний коммит автора: `e72eb50`
-- `current-project/backend/internal/core/config/config.go` — последний коммит автора: `2def0c0`
+- `current-project/backend/cmd/api/main.go` — последний коммит автора: `be078f1`
+- `current-project/backend/go.mod` — последний коммит автора: `be078f1`
+- `current-project/backend/go.sum` — последний коммит автора: `be078f1`
+- `current-project/backend/internal/core/config/config.go` — последний коммит автора: `be078f1`
 - `current-project/backend/internal/core/database/postgres.go` — последний коммит автора: `ff3df0d`
 - `current-project/backend/internal/core/database/transaction.go` — последний коммит автора: `8bfbe10`
 - `current-project/backend/internal/core/logger/logger.go` — последний коммит автора: `8bfbe10`
-- `current-project/backend/internal/core/router/router.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/core/router/router.go` — последний коммит автора: `a0117a5`
 - `current-project/backend/internal/entity/candidate.go` — последний коммит автора: `2def0c0`
+- `current-project/backend/internal/entity/chain.go` — последний коммит автора: `d50ee94`
 - `current-project/backend/internal/entity/chain_draft.go` — последний коммит автора: `d6f3687`
-- `current-project/backend/internal/entity/errors.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/internal/handler/chain/contracts.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/internal/handler/chain/handler.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/entity/errors.go` — последний коммит автора: `1e1f37e`
+- `current-project/backend/internal/handler/chain/contracts.go` — последний коммит автора: `d50ee94`
+- `current-project/backend/internal/handler/chain/handler.go` — последний коммит автора: `1e1f37e`
 - `current-project/backend/internal/infrastructure/embedding/tei_client.go` — последний коммит автора: `5ed02da`
-- `current-project/backend/internal/repository/chain/repository.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/repository/chain/repository.go` — последний коммит автора: `be078f1`
+- `current-project/backend/internal/repository/cluster/repository.go` — последний коммит автора: `bd9a6be`
 - `current-project/backend/internal/repository/search/vector.go` — последний коммит автора: `2def0c0`
-- `current-project/backend/internal/service/chain/contracts.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/service/chain/contracts.go` — последний коммит автора: `be078f1`
 - `current-project/backend/internal/service/chain/freeze_service.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/internal/service/chain/service.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/service/chain/service.go` — последний коммит автора: `be078f1`
 - `current-project/backend/internal/service/item/contracts.go` — последний коммит автора: `9e7f76d`
 - `current-project/backend/internal/service/matching/cycle_finder.go` — последний коммит автора: `d6f3687`
-- `current-project/backend/internal/service/matching/matching_facade.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/pkg/utils/ranker/chain_score_calculator.go` — последний коммит автора: `9e7f76d`
-- `current-project/backend/pkg/utils/ranker/ranker_config.go` — последний коммит автора: `9e7f76d`
-- `current-project/backend/pkg/utils/ranker/ranker_state.go` — последний коммит автора: `9e7f76d`
-- `current-project/backend/tests/handler/chain/handler_test.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/internal/service/matching/matching_facade.go` — последний коммит автора: `be078f1`
+- `current-project/backend/internal/service/matching/ml_ranker.go` — последний коммит автора: `be078f1`
+- `current-project/backend/pkg/utils/ranker/chain_score_calculator.go` — последний коммит автора: `be078f1`
+- `current-project/backend/pkg/utils/ranker/ml_features.go` — последний коммит автора: `be078f1`
+- `current-project/backend/pkg/utils/ranker/models/ranker_v1.txt` — последний коммит автора: `e674e14`
+- `current-project/backend/pkg/utils/ranker/predictor.go` — последний коммит автора: `be078f1`
+- `current-project/backend/pkg/utils/ranker/ranker_config.go` — последний коммит автора: `be078f1`
+- `current-project/backend/pkg/utils/ranker/ranker_state.go` — последний коммит автора: `be078f1`
+- `current-project/backend/tests/handler/chain/handler_test.go` — последний коммит автора: `1e1f37e`
 - `current-project/backend/tests/infrastructure/embedding/tei_client_test.go` — последний коммит автора: `9e7f76d`
-- `current-project/backend/tests/router/router_test.go` — последний коммит автора: `2602e0a`
-- `current-project/backend/tests/service/chain/service_test.go` — последний коммит автора: `2602e0a`
+- `current-project/backend/tests/router/router_test.go` — последний коммит автора: `d50ee94`
+- `current-project/backend/tests/service/chain/service_test.go` — последний коммит автора: `be078f1`
 - `current-project/backend/tests/service/item/service_test.go` — последний коммит автора: `4a7b4fc`
-- `current-project/backend/tests/service/matching/chain_score_calculator_test.go` — последний коммит автора: `9e7f76d`
+- `current-project/backend/tests/service/matching/chain_score_calculator_test.go` — последний коммит автора: `be078f1`
 - `current-project/backend/tests/service/matching/cycle_finder_test.go` — последний коммит автора: `d6f3687`
 - `current-project/backend/tests/service/matching/matching_test.go` — последний коммит автора: `2602e0a`
-- `current-project/docker-compose.yml` — последний коммит автора: `2def0c0`
+- `current-project/docker-compose.prod.yml` — последний коммит автора: `be078f1`
+- `current-project/docker-compose.yml` — последний коммит автора: `be078f1`
+- `current-project/ml/.python-version` — последний коммит автора: `bd1fc42`
+- `current-project/ml/README.md` — последний коммит автора: `be078f1`
+- `current-project/ml/features.json` — последний коммит автора: `3b6b387`
+- `current-project/ml/golden/golden_v1.json` — последний коммит автора: `9d61fa3`
+- `current-project/ml/notebooks/ranker_train.py` — последний коммит автора: `e674e14`
+- `current-project/ml/notebooks/train_ranker.ipynb` — последний коммит автора: `e674e14`
+- `current-project/ml/pyproject.toml` — последний коммит автора: `e674e14`
+- `current-project/ml/reports/figures/reliability.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_beeswarm.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_count.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_is_proposed.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_liquidity_min.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_match_mean.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_min_edge.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/figures/shap_dependence_progress.png` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/sim_v1.md` — последний коммит автора: `9d61fa3`
+- `current-project/ml/reports/v1.md` — последний коммит автора: `e674e14`
+- `current-project/ml/requirements.txt` — последний коммит автора: `e674e14`
+- `current-project/ml/simulator/README.md` — последний коммит автора: `9d61fa3`
+- `current-project/ml/simulator/check.go` — последний коммит автора: `9d61fa3`
+- `current-project/ml/simulator/csv.go` — последний коммит автора: `3b6b387`
+- `current-project/ml/simulator/dist.go` — последний коммит автора: `3b6b387`
+- `current-project/ml/simulator/features.go` — последний коммит автора: `3b6b387`
+- `current-project/ml/simulator/generate.go` — последний коммит автора: `9d61fa3`
+- `current-project/ml/simulator/go.mod` — последний коммит автора: `be078f1`
+- `current-project/ml/simulator/go.sum` — последний коммит автора: `be078f1`
+- `current-project/ml/simulator/main.go` — последний коммит автора: `bd1fc42`
+- `current-project/ml/simulator/simulator_test.go` — последний коммит автора: `9d61fa3`
+- `current-project/ml/uv.lock` — последний коммит автора: `e674e14`
 
 ## Исторические файлы
 
 - `historical-archive/backend/cmd/server/main.go` — последняя версия автора: `ff3df0d`
+- `historical-archive/backend/internal/core/config/ranker_mode_test.go` — последняя версия автора: `be078f1`
 - `historical-archive/backend/internal/core/database/postgres_test.go` — последняя версия автора: `ff3df0d`
 - `historical-archive/backend/internal/features/chains/application/chain_response_service.go` — последняя версия автора: `8bfbe10`
 - `historical-archive/backend/internal/features/chains/application/chain_service.go` — последняя версия автора: `8bfbe10`
@@ -105,11 +144,14 @@
 - `historical-archive/backend/internal/service/item/item_service.go` — последняя версия автора: `9e7f76d`
 - `historical-archive/backend/internal/service/matching/candidate_validator.go` — последняя версия автора: `2def0c0`
 - `historical-archive/backend/internal/service/matching/chain_score_calculator.go` — последняя версия автора: `d6f3687`
+- `historical-archive/backend/internal/service/matching/ml_ranker_test.go` — последняя версия автора: `6a542c7`
 - `historical-archive/backend/internal/service/matching/ranker_config.go` — последняя версия автора: `d6f3687`
 - `historical-archive/backend/internal/service/matching/ranker_state.go` — последняя версия автора: `d6f3687`
 - `historical-archive/backend/migrations/.gitkeep` — последняя версия автора: `8bfbe10`
 - `historical-archive/backend/migrations/000009_add_living_offer_unique.down.sql` — последняя версия автора: `c3fcc05`
 - `historical-archive/backend/migrations/000009_add_living_offer_unique.up.sql` — последняя версия автора: `c3fcc05`
+- `historical-archive/backend/pkg/utils/ranker/ml_features_test.go` — последняя версия автора: `be078f1`
+- `historical-archive/backend/pkg/utils/ranker/predictor_test.go` — последняя версия автора: `be078f1`
 
 ## Удаления без версии автора
 
@@ -119,3 +161,4 @@
 - `backend/migrations/migrations/000001_init_schema.sql` — удаление в коммите автора: `954d442`; исходный файл не переносился, так как он не был создан или изменён автором.
 - `backend/migrations/migrations/000002_seed_categories.sql` — удаление в коммите автора: `e72eb50`; исходный файл не переносился, так как он не был создан или изменён автором.
 - `backend/tests/db/migrator_integration_test.go` — удаление в коммите автора: `e72eb50`; исходный файл не переносился, так как он не был создан или изменён автором.
+- `go.mod` — удаление в коммите автора: `bd1fc42`; исходный файл не переносился, так как он не был создан или изменён автором.

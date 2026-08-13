@@ -1,6 +1,7 @@
 .env
 .env.*
 !current-project/.env.example
+!current-project/.env.deploy.example
 *.log
 bin/
 coverage.out
